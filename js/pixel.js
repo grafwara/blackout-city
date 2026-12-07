@@ -90,6 +90,18 @@ window.Pixel = (() => {
       '......yy', '.....yy.', '....yy..', '...yyyy.',
       '..yyyy..', '....yy..', '...yy...', '..yy....'
     ],
+    flashlight: [
+      '............', '..ggggggg.yy', '.gggggggggyy', '.gkgkgkgggyy',
+      '.gggggggggyy', '..ggggggg.yy', '............'
+    ],
+    meter: [
+      'kkkkkkkkkk', 'kyyyyyyyyk', 'kyccccccyk', 'kyckkkkcyk', 'kyccccccyk', 'kyyyyyyyyk',
+      'kyy.kk.yyk', 'kyykkkkyyk', 'kyy.kk.yyk', 'kyyyyyyyyk', 'kyrryybbyk', 'kkkkkkkkkk'
+    ],
+    keycard: [
+      'cccccccccccc', 'cwwwwwwwwwwc', 'cwyywwwwwwwc', 'cwyywkkkkkwc',
+      'cwwwwwwwwwwc', 'cwkkkkkkkkwc', 'cwwwwwwwwwwc', 'cccccccccccc'
+    ],
     fuse: ['gccccccg', 'gyyyyyyg', 'gccccccg'],
     fuseX: ['gnnnnnng', 'gyrn.nrg', 'gnnnnnng']
   };

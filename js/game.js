@@ -192,6 +192,7 @@
           <button class="btn big" data-go="setup">▶ Spielen</button>
           <button class="btn cyan" data-go="board">★ Rangliste</button>
           <button class="btn ghost" data-go="help">? Anleitung</button>
+          <a class="btn red" href="escape/">NEU: Escape-Modus ⚡</a>
         </div>
         ${best ? `<div class="best">Dein Rekord: <b>$${fmtCash(best)}</b> · ${rankFor(best)}</div>` : ''}
         ${Board.online ? '' : '<div class="note">Offline-Modus: Die Rangliste gilt nur auf diesem Gerät.</div>'}

@@ -47,6 +47,7 @@ code { font-family: var(--fb); background: #1a1f4a; padding: 0 6px; color: var(-
 .btn:disabled { opacity: 0.45; cursor: default; transform: none; }
 .btn:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
 .btn.big { font-size: 14px; padding: 16px 20px; }
+a.btn { display: inline-block; text-decoration: none; text-align: center; box-sizing: border-box; }
 .btn.cyan { background: #0fb5c9; }
 .btn.ghost { background: #232966; }
 .btn.red { background: var(--red); }

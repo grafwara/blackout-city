@@ -19,6 +19,21 @@ Die Kurzschluss-Crew hat das Stromnetz sabotiert – die Schüler bringen Bezirk
 
 **Spielmechanik:** 3 Sicherungen = Leben · Combo-Multiplikator · Zeitbonus · fehlerfreier Auftrag gibt eine Ersatzsicherung zurück · nach jedem Fehler wird der Lösungsweg erklärt · alle Zahlen werden jedes Mal neu erzeugt, sodass Wiederholen nicht langweilig wird.
 
+## Version 2: Escape-Modus (`escape/`)
+
+Der Kurzschluss-König sperrt die Spieler im Kraftwerk ein – **20 Minuten Countdown** bis zum totalen Blackout. In jedem Raum steckt eine Ziffer des Fluchtcodes.
+
+| Raum | Was passiert | Thema |
+|------|--------------|-------|
+| 1 Wachraum | Stockdunkel, mit der Taschenlampe absuchen. Spind mit Quiz-Schloss, Notiz mit Schaltung, Türcode = R_ges | Reihe, Grundwissen |
+| 2 Schaltraum | Kabel selbst ziehen (echte Schaltungsberechnung): erst Reihe (je 4 V), dann parallel (je 12 V), Prüffrage R_ges | Reihe/Parallel |
+| 3 Messlabor | Multimeter: Voltmeter parallel, Amperemeter nur an der Brücke (sonst Kurzschluss!). Rₓ = U / I ist der Tresorcode | Messen, Ohm |
+| 4 Kabeltunnel | E-Kart-Rennen: durch das Tor mit der richtigen Antwort fahren, Blitze sammeln, Funken ausweichen | gemischt |
+| 5 Leitstand | Überlast-Protokoll: gemischte Schaltung Schritt für Schritt, dann Fluchtcode in der richtigen Reihenfolge | gemischte Schaltung |
+
+Falsche Codes und Kurzschlüsse kosten Strafzeit, Hinweise von Zoe kosten 45 s. Punkte = gelöste Rätsel + 10 $ je übrige Sekunde + 2.000 $ Fluchtbonus. Eigene Rangliste („Fluchtrekorde“) in der Tabelle `escape_scores`.
+Am besten am PC/Tablet spielen (am Handy geht es auch, ist aber eng).
+
 ## Rangliste (Supabase)
 
 1. In Supabase einmal `supabase/schema.sql` im **SQL Editor** ausführen.

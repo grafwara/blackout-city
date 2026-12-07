@@ -394,5 +394,5 @@ window.Tasks = (() => {
   SORT.forEach(c => { LABELS[c.id] = 'Sortieren: ' + c.t + ' → ' + (c.a === 'L' ? 'Reihe' : 'Parallel'); });
   FACTS.forEach(f => { LABELS[f.id] = 'Fakt/Fake: ' + f.t + ' → ' + (f.a ? 'Fakt' : 'Fake'); });
 
-  return { MISSION_TASKS, arcade, boss, parseNum, checkNum, fmt, sub, LABELS, rnd };
+  return { MISSION_TASKS, arcade, boss, parseNum, checkNum, fmt, sub, LABELS, rnd, MC, PAIRS, isNice };
 })();

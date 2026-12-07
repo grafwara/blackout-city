@@ -69,6 +69,7 @@ window.SFX = (() => {
     boom() { noise(0.5, 0.4, 0, 120); },
     get on() { return on; },
     unlock() { ac(); },
+    raw: { tone, noise },
     toggle() {
       on = !on;
       try { localStorage.setItem('bc_sound', on ? '1' : '0'); } catch (e) { /* egal */ }
